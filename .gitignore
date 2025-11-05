@@ -1,0 +1,27 @@
+## Ignore Visual Studio temporary files, build results, and other clutter
+
+# Build folders
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Tt]emp/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio working folder
+.vs/
+
+# Other common files
+*.dbmdl
+*.cache
+*.pdb
+*.dll
+*.exe
+*.log
+*.zip
+*.tmp

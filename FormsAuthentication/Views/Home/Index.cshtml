@@ -1,0 +1,47 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Welcome Happiness</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@300;700&display=swap" rel="stylesheet">
+    <link href="~/Content/Home.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <!-- SweetAlert2 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+
+    <!-- SweetAlert2 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome, Beautiful Soul! ✨</h1>
+        <p>This space is made to brighten your day 🌈</p>
+        
+        <button onclick="showJoy()">Spread the Joy</button>
+    </div>
+</body>
+</html>
+<script>
+    function showJoy() {
+        Swal.fire({
+            title: '🌟 You are amazing!',
+            text: 'Never forget how special you are!',
+            icon: 'success',
+            confirmButtonText: '😊 Thank You',
+            background: '#fff7e6',
+            color: '#ff944d',
+            confirmButtonColor: '#ffa94d',
+            customClass: {
+                popup: 'animated tada'
+            }
+        });
+    }
+</script>
